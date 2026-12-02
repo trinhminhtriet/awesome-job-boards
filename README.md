@@ -50,6 +50,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Levels.fyi](https://levels.fyi/jobs)
 - [X jobs](https://x.com/jobs)
 - [ATS Jobs MCP](https://github.com/GeminiGeorge22/ats-jobs-mcp) - Open-source MCP server for AI agents: New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Needs your own Apify API token.
+- [IsItHiring](https://isithiring.com/) - 179,000+ jobs read straight from employers' own careers pages (Greenhouse, Lever, Ashby and more), with a hiring score per company and a free ghost job checker.
 
 ## Artificial Intelligence (AI)
 
