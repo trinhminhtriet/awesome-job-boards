@@ -337,6 +337,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 - [Vagas](https://www.vagas.com.br/) | Over 80 million resumes, 5 million unique visitors per month, and 115 million pageviews. Among the 200 largest sites in Brazil and 6,000 in the world (Job board).
 - [The Bridge](http://www.thebridge.social/) | Tech, digital, and UX jobs at consultancies, startups, and companies (Job board).
+- [vaguinhas](https://vaguinhas.com.br/) | Remote, hybrid and on-site jobs in Brazil, collected daily from companies' own career pages; free, no sign-up on vaguinhas (Job board).
 
 ### Canada
 
