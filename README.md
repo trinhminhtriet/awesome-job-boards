@@ -51,6 +51,8 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [X jobs](https://x.com/jobs)
 - [ATS Jobs MCP](https://github.com/GeminiGeorge22/ats-jobs-mcp) - Open-source MCP server for AI agents: New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Needs your own Apify API token.
 
+- [VisaPath](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) - Zero-login 10-country visa-sponsoring & remote direct-ATS job explorer cross-verified against official government sponsor registers (with CC-BY-4.0 open dataset)
+
 ## Artificial Intelligence (AI)
 
 - [AI Dev Jobs](https://aidevboard.com) - AI/ML developer jobs with REST API and MCP server for agents
