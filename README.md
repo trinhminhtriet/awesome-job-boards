@@ -50,6 +50,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Levels.fyi](https://levels.fyi/jobs)
 - [X jobs](https://x.com/jobs)
 - [ATS Jobs MCP](https://github.com/GeminiGeorge22/ats-jobs-mcp) - Open-source MCP server for AI agents: New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Needs your own Apify API token.
+- [Green Jobs HQ](https://greenjobshq.com/) - 11,000+ live climate, renewable-energy, and sustainability jobs worldwide from 640+ employers, updated daily, with sector, job function, country, remote, and salary filters + a free no-auth MCP server (`https://mcp.greenjobshq.com`).
 
 ## Artificial Intelligence (AI)
 
