@@ -229,6 +229,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [DoableFromHome](https://doablefromhome.com) - Remote tech jobs checked for country hiring restrictions.
 - [Dynamite Jobs](https://dynamitejobs.com/) - Jobs from remote-first companies
 - [Flexjobs](http://www.flexjobs.com/jobs/) - A service purely focusing on telecommuting, part-time, flexible jobs.
+- [Jobs of the Day](https://getjotd.com) - Free, login-free curated directory of 559+ remote USD roles across 12 domains and 7 platforms, with browser-side ATS keyword matching and ready-to-use CV/interview prompts.
 - [Just Remote](https://justremote.co/remote-jobs)
 - [Remote Role](https://remoterole.com/) - A job board exclusively for remote and remote-friendly jobs.
 - [Remote some](https://remotesome.com/) - Full-time remote-first engineering jobs.
