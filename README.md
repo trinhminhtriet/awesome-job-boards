@@ -93,6 +93,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Woody3](https://www.woodyjobs.com) - Find your dream non-tech job in Web3
 - [Jobs In Blockchain](https://jobsinblockchain.com) - Discover latest Blockchain, Web3, Smart Contracts, Defi, NFT, Cryptocurrency related jobs
 - [CryptoJobsHQ](https://cryptojobshq.com) - Crypto and web3 jobs in 13 categories with salary data per company; every listing is checked daily and filled or dead jobs are removed automatically
+- [Dapping](https://dapp.ing/jobs) - Crypto and AI jobs, grants, bounties and hackathons, next to builder profiles where a role shows as verified only when a company verified by Dapping confirms it. Free for builders.
 
 ## Cloud
 
