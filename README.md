@@ -50,6 +50,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Levels.fyi](https://levels.fyi/jobs)
 - [X jobs](https://x.com/jobs)
 - [ATS Jobs MCP](https://github.com/GeminiGeorge22/ats-jobs-mcp) - Open-source MCP server for AI agents: New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Needs your own Apify API token.
+- [SWE Tier List](https://swetierlist.com) - Ranks 1,588 tech, AI and trading companies for software engineers, with typical intern, new grad and senior pay per company. Data is open under CC BY 4.0 ([GitHub](https://github.com/swetierlist/swe-tier-list)).
 
 ## Artificial Intelligence (AI)
 
