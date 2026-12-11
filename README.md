@@ -133,6 +133,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ## Gaming
 
 - [Work With Indies](https://www.workwithindies.com) - A single place find all the cool jobs in indie games
+- [ArtBlast](https://artblast.co/) - Daily email of 10 to 60+ curated jobs for game, animation and VFX artists: 3D, concept, environment, character and technical art. Company names and apply links are for members.
 
 ## Growth Hacking
 
