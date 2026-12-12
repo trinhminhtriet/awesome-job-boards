@@ -414,6 +414,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [WikiJob](https://www.wikijob.co.uk/uk/jobs/)
 - [DevITjobs UK](https://devitjobs.uk/)
 - [JobTEAM](https://www.jobvector.de/) | All-sector job board, used by agency recruiters.
+- [JobMatcher UK](https://jobmatcherlab.com/) | UK jobs from retail, logistics and hospitality employers on a map, filterable by town, with a take-home pay calculator.
 
 ### Germany
 
@@ -562,6 +563,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [RemoteScout](https://remotescout.ch)
 - [zuhausejobs.com](https://zuhausejobs.com) | Germany, Austria & Switzerland
 - [lovejob](https://en.lovejob.lt/)
+- [JobMatcher](https://jobmatcher.hu/) | Hungary. Jobs on a map, filterable by town and category, with a gross-to-net salary calculator.
 
 ### Turkey
 
