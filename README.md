@@ -251,7 +251,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [MarketRemotely](https://marketremotely.com/) - Remote marketing jobs from all over the internet
 - [OkJob](https://okjob.io/) - 4 day week job board
 - [Aworkado](https://aworkado.co/) - Remote-only jobs aggregated daily from company ATS boards
-- [HeyRole](https://heyrole.ai/) - Remote jobs with location, role and seniority filters, an AI job-search assistant, and links to original listings.
+- [remoteYes](https://remoteyes.io/) - Remote jobs with location, role and seniority filters, an AI job-search assistant, and links to original listings.
 - [Jobless](https://jobless.dev/jobs) - 1M+ jobs aggregated from company career pages and ATS platforms, refreshed continuously with stale listings pruned
 
 ## Startups
