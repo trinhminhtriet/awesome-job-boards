@@ -98,6 +98,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 - [CNCF Job Board](https://jobs.cncf.io/) - Kubernetes and cloud native jobs
 - [Cloud Careers Hub](https://cloudcareershub.com/) - Job board for all roles related to Cloud Computing & Artificial Intelligence
+- [CloudJob](https://cloudjob.one) - 350+ Cloud, DevOps, SRE, Kubernetes & Platform Engineering roles pulled daily from 42+ infrastructure employers' ATS boards
 
 ## Database
 
