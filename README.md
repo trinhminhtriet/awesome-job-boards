@@ -117,6 +117,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ## Embedded
 
 - [EmbeddedJobs](https://embedded.jobs) - Job board dedicated to embedded systems and firmware engineering roles
+- [RoboticJob](https://roboticjob.one) - 650+ Robotics, Autonomy, Embedded Systems, ROS2, Firmware & Defense Engineering jobs synced daily from verified ATS boards
 
 ## DevOps
 
