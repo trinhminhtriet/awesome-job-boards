@@ -129,6 +129,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ## Finance
 
 - [OpenQuant](https://openquant.co) - Find the best jobs in Quantitative Finance
+- [FinanceJob](https://financejob.one) - 260+ Startup Finance, FP&A, Accounting, CPA, Corporate Tax, Audit & Treasury jobs pulled daily from 50+ tech employers' ATS boards
 
 ## Gaming
 
