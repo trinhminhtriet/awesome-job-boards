@@ -270,6 +270,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [underpin](https://www.underpin.company/) - Tech jobs and job search advice from an actual recruiter
 - [Christian Tech Jobs](https://www.christiantechjobs.io/) - Tech jobs at Christian companies
 - [FoundRole](https://www.foundrole.com/) - AI job search with a Kanban tracker and career tools — free
+- [Aupply Open Job Lists](https://aupply-extension.github.io/) - Daily verified direct-employer software jobs for India freshers, US entry-level/new grads, and 2026-2027 tech internships (with free JSON feeds)
 
 ## Writing
 
