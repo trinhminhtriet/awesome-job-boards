@@ -72,6 +72,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ## Big Data
 
 - [DataJobs.com](https://datajobs.com/)
+- [Data Job House](https://datajobhouse.com/) - Data jobs straight from employers' own careers pages, no recruiters
 - [Data Yoshi](https://www.datayoshi.com/) - Jobs in Data Science, Analytics, AI and Machine Learning
 - [Wait, What Do You Do?](https://waitwhatdoyoudo.com/) - Jobs in data science, analytics, and engineering where you know what you'll really be doing
 - [Data Science Jobs Canada](https://www.datasciencejobscanada.com/) - Jobs in Data Science, Data Engineering, Data Analysis, AI, and Machine Learning
