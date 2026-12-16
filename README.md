@@ -298,6 +298,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [National Labor Exchange](https://usnlx.com/)
 - [juju](https://www.juju.com/)
 - [CareJobs.Now](https://carejobs.now/) - Healthcare jobs across the US (nursing, allied health, physicians, techs), read daily from 258 hospitals' and health systems' own career sites, with posted pay.
+- [Openings First](https://openingsfirst.com/) - Jobs read every day from 150,000+ companies' own career pages in the US and India, listed the day they're posted; also usable inside ChatGPT and Claude.
 
 ### Argentina
 
