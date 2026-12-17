@@ -578,6 +578,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ### Asia
 
 - [ITviec](https://itviec.com)
+- [Health Vietnam](https://healthvietnam.com/jobs) - Vietnam healthcare job directory and bilingual gross-to-net salary/benefits calculator with a zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`).
 
 ### Kenya
 
