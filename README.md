@@ -137,6 +137,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ## Growth Hacking
 
 - [GrowthHackers](https://jobs.growthhackers.com/)
+- [MarketingJobs.io](https://marketingjobs.io/) - Dedicated marketing and growth job board with 1,000+ live roles across 1,300+ companies and quarterly hiring reports
 
 ## InfoSec
 
