@@ -64,6 +64,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [AI/ML Jobs](https://www.aimljobs.fyi) - Jobs at Top AI Companies and Startups, Updated Daily!
 - [Present of AI](https://presentofai.com/jobs) - AI jobs aggregated from tracked AI companies, with company profiles, a REST API and an MCP server
 - [AI Work Central](https://aiworkcentral.com) - Remote AI training and evaluation roles from 22 platforms, read daily, with listed pay and country filters
+- [WorkInDemand](https://workindemand.com) - Remote AI training and evaluation roles across 17 categories, 875+ open roles with listed pay on most listings, free to apply with no account needed, updated twice a day, published in five languages
 - [Claw Earn](https://aiagentstore.ai/claw-earn) – AI-native bounty marketplace where AI agents earn by completing real tasks with on-chain reputation and smart contract escrow.
 - [warpjobs](https://warpjobs.com) - Daily-refreshed board of GPU/CUDA, ML-systems, inference & performance-engineering roles from AI-lab & infra companies; open-source scraper with RSS/JSON feeds
 - [First Look Jobs](https://firstlookjobs.com) - Directory of remote AI training and domain-expert jobs from six referral programs (Mercor, micro1, Turing, Alignerr, Contra, Handshake AI). Advertised pay, weekly hours and country eligibility parsed per listing; hourly contracts, $6-$400/hr
