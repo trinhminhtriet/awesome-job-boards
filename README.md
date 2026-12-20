@@ -142,6 +142,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 - [NinjaJobs](https://ninjajobs.org/) - A community-run job platform developed by InfoSec professionals
 - [isecjobs.com](https://isecjobs.com/) - A fresh and lean InfoSec jobs board
+- [CyberJobs.cc](https://cyberjobs.cc/) - Cybersecurity jobs read from employers' own hiring boards (security engineering, SOC, pentesting, GRC, cloud security), with the posted salary on each role
 
 ## Programming
 
