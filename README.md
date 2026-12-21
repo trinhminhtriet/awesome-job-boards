@@ -261,6 +261,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [coolstartupjobs](https://www.coolstartupjobs.com) - Find jobs at growing startups
 - [Work in biotech](https://workinbiotech.com/) - Find a biotech startup job
 - [VCBacked](https://www.vcbacked.co/startup-jobs) - Jobs at startups that recently raised venture funding
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 
 ## Tech
 
