@@ -562,6 +562,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [RemoteScout](https://remotescout.ch)
 - [zuhausejobs.com](https://zuhausejobs.com) | Germany, Austria & Switzerland
 - [lovejob](https://en.lovejob.lt/)
+- [Europe Tech Internships 2027](https://github.com/wiks-sq/europe-tech-internships-2027) | Tech internships and graduate roles across Europe, refreshed daily with direct employer links (Job aggregator).
 
 ### Turkey
 
