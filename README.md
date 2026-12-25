@@ -578,6 +578,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ### Asia
 
 - [ITviec](https://itviec.com)
+- [Stuket](https://stuket.in) - Free search across jobs and internships in India, from company career pages and Indian job boards.
 
 ### Kenya
 
