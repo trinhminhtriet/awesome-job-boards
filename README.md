@@ -286,6 +286,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 ## World
 
 - [Talent.com](https://www.talent.com/) | Global job search engine.
+- [robbi.work](https://robbi.work) | Free job search in 15 countries without sign-up. Listings come from companies' own careers pages and partners such as Careerjet (Job aggregator).
 - [CareerBliss](https://www.careerbliss.com/) | Career community focused on workplace happiness.
 
 ### United_States
