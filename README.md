@@ -261,6 +261,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [coolstartupjobs](https://www.coolstartupjobs.com) - Find jobs at growing startups
 - [Work in biotech](https://workinbiotech.com/) - Find a biotech startup job
 - [VCBacked](https://www.vcbacked.co/startup-jobs) - Jobs at startups that recently raised venture funding
+- [Otto Sensei](https://www.ottosensei.com/startup-jobs) - Open jobs at startups and funded companies, read daily from their own job boards
 
 ## Tech
 
