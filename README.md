@@ -298,6 +298,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [National Labor Exchange](https://usnlx.com/)
 - [juju](https://www.juju.com/)
 - [CareJobs.Now](https://carejobs.now/) - Healthcare jobs across the US (nursing, allied health, physicians, techs), read daily from 258 hospitals' and health systems' own career sites, with posted pay.
+- [BeeRoles](https://beeroles.com/) - 10,000+ tech jobs (engineering, data/AI, product, sales) at top US companies such as OpenAI, Stripe and GitLab, read daily from each company's own careers page, with salary ranges where published and a remote filter. Free to search, no login.
 
 ### Argentina
 
