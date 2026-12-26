@@ -50,6 +50,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Levels.fyi](https://levels.fyi/jobs)
 - [X jobs](https://x.com/jobs)
 - [ATS Jobs MCP](https://github.com/GeminiGeorge22/ats-jobs-mcp) - Open-source MCP server for AI agents: New job postings since any date or window (24h, 7d, 30d) from Ashby, Greenhouse, Lever and SmartRecruiters job boards. Needs your own Apify API token.
+- [Frontrunner Jobs](https://jobsfrontrunner.com/jobs) - Search more than 170,000 open jobs in the US, India, Canada, the UK and more, free and without an account. Also has a JSON API and an MCP server for AI assistants
 
 ## Artificial Intelligence (AI)
 
