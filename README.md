@@ -142,7 +142,8 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 - [NinjaJobs](https://ninjajobs.org/) - A community-run job platform developed by InfoSec professionals
 - [isecjobs.com](https://isecjobs.com/) - A fresh and lean InfoSec jobs board
-
+- [Secruit](https://secruit.co) - Cybersecurity job board pulling open roles daily from company career pages, filterable by role category, country, and work mode. No login required.
+  
 ## Programming
 
 ### Aggregator
