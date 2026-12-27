@@ -354,6 +354,8 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [MaRS D - Work in Tech](https://www.marsdd.com/work-in-tech/community-job-board/) | Toronto's largest tech community hub, with links to other affiliated hubs in Canada (Job board).
 - [Workopolis](https://www.workopolis.com/en/) | Major job board and platform (Job board).
 - [Tech Ladies](https://www.hiretechladies.com/) | A worldwide community with 50,000 members offering a free job board, opportunities to learn, and career support for women in tech (Social network).
+- [k12.careers](https://k12.careers/) - K-12 teaching and school jobs across Canada, by province, city and subject.
+- [VitalHires](https://vitalhires.io/) - Healthcare jobs across Canada (nursing, allied health, dental, lab), by province, city and specialty.
 
 ### Colombia
 
