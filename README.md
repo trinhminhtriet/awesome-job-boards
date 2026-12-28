@@ -79,6 +79,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [AiJobsTracker](https://aijobs.18offers.com/) - Live aggregator of 400+ AI-first companies's job boards, updated daily
 - [FindADataJob](https://findadatajob.com/) - Global job board focused on data analyst roles.
 - [RealAnalystJobs](https://realanalystjobs.com/) - Data, business and product analyst jobs read from company career pages, re-checked daily
+- [Vector87](https://vector87.com/) - Enterprise AI and data job market monitor tracking 37k+ active roles directly from S&P 500 and European Top 100 corporate ATS portals
 
 ## Blockchain
 
