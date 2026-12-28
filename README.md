@@ -253,6 +253,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Aworkado](https://aworkado.co/) - Remote-only jobs aggregated daily from company ATS boards
 - [HeyRole](https://heyrole.ai/) - Remote jobs with location, role and seniority filters, an AI job-search assistant, and links to original listings.
 - [Jobless](https://jobless.dev/jobs) - 1M+ jobs aggregated from company career pages and ATS platforms, refreshed continuously with stale listings pruned
+- [MinuteRoles](https://minuteroles.com/jobs/remote) - Remote roles read from companies' own job boards, with first-seen times; free 72h-delayed preview, paid live feed.
 
 ## Startups
 
