@@ -253,6 +253,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [Aworkado](https://aworkado.co/) - Remote-only jobs aggregated daily from company ATS boards
 - [HeyRole](https://heyrole.ai/) - Remote jobs with location, role and seniority filters, an AI job-search assistant, and links to original listings.
 - [Jobless](https://jobless.dev/jobs) - 1M+ jobs aggregated from company career pages and ATS platforms, refreshed continuously with stale listings pruned
+- [Remotely Scaled](https://remotelyscaled.com/) - Free remote jobs read daily from companies' own careers sites; direct employers only, no staffing agencies.
 
 ## Startups
 
