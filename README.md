@@ -481,7 +481,6 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 ### Denmark
 
-- [Jobindex](https://www.jobindex.dk/)
 - [It Job Bank](https://www.it-jobbank.dk/)
 - [Jobs in Copenhagen](https://www.jobsincopenhagen.com/)
 - [Open Jobs in Denmark](https://www.state-of-denmark.com/jobs)
@@ -489,12 +488,10 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 ### Italy
 
-- [Jobrapido](https://it.jobrapido.com/)
 - [Experteer](https://www.experteer.com/)
 - [Adecco](https://www.adecco.it/)
 - [Lavoro Digitale Italia](https://www.lavorodigitaleitalia.it)
 - [Experis](https://www.experis.it/)
-- [Infojobs](https://www.infojobs.it/)
 - [Cercolavoro](https://www.cercolavoro.it/)
 - [Subito](https://www.subito.it/)
 - [Rete Informatica Lavoro](https://reteinformaticalavoro.it/)
