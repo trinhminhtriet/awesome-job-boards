@@ -270,6 +270,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [underpin](https://www.underpin.company/) - Tech jobs and job search advice from an actual recruiter
 - [Christian Tech Jobs](https://www.christiantechjobs.io/) - Tech jobs at Christian companies
 - [FoundRole](https://www.foundrole.com/) - AI job search with a Kanban tracker and career tools — free
+- [Remoet](https://www.remoet.dev/) - Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters
 
 ## Writing
 
