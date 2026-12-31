@@ -53,6 +53,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 
 ## Artificial Intelligence (AI)
 
+- [AITraining.jobs](https://aitraining.jobs) - Remote AI training, RLHF, and domain-expert evaluation jobs across 20+ platforms with pay ranges and an open JSON API
 - [AI Dev Jobs](https://aidevboard.com) - AI/ML developer jobs with REST API and MCP server for agents
 - [Jobloo](https://jobloo.co/) - AI-powered job application platform that tailors resumes for each job description and auto-applies to Workday, Greenhouse, Lever, and LinkedIn Easy Apply.
 - [Agentic Engineering Jobs](https://agentic-engineering-jobs.com) - Job board for engineers building agentic systems (RAG, AI agents, LLM-powered products, agent orchestration). Free to post, free to browse.
