@@ -298,6 +298,7 @@ Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTIN
 - [National Labor Exchange](https://usnlx.com/)
 - [juju](https://www.juju.com/)
 - [CareJobs.Now](https://carejobs.now/) - Healthcare jobs across the US (nursing, allied health, physicians, techs), read daily from 258 hospitals' and health systems' own career sites, with posted pay.
+- [Verith](https://verith.co/) - US jobs read from employers' own career sites, with first-posted dates, edit and pay change history, and company reviews.
 
 ### Argentina
 
